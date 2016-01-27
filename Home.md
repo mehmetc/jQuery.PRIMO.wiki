@@ -1,4 +1,4 @@
-Welcome to the jQuery.PRIMO wiki!
+# Welcome to the jQuery.PRIMO wiki!
 
-# FAQ
+## FAQ
 * Testing installation
